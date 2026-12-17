@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#A0D2DF"/>
+      <stop offset="0.5" stop-color="#60A2BD"/>
+      <stop offset="1" stop-color="#2A6186"/>
+    </linearGradient>
+    <linearGradient id="v" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E0EDEA"/>
+      <stop offset="1" stop-color="#A0D2DF"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="58" fill="url(#g)"/>
+  <!-- leaf -->
+  <path d="M128 38c46 22 70 62 62 104-6 32-30 56-62 76-32-20-56-44-62-76-8-42 16-82 62-104z" fill="url(#v)" opacity=".95"/>
+  <!-- central vein forming a T -->
+  <path d="M86 92h84" stroke="#2A6186" stroke-width="14" stroke-linecap="round"/>
+  <path d="M128 92v108" stroke="#2A6186" stroke-width="14" stroke-linecap="round"/>
+  <path d="M128 150l-26-20M128 176l24-18" stroke="#4787A7" stroke-width="8" stroke-linecap="round" opacity=".8"/>
+</svg>
