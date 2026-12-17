@@ -18,8 +18,8 @@ Le serveur de comptes utilisera plus tard le sous-domaine `comptes.volary.fr`, i
 
 ## Avant d'ouvrir les paiements
 
-Les pages légales contiennent des champs surlignés en jaune, `[À compléter : …]` : identité de l'éditeur,
-SIRET, contact, hébergeur du serveur, médiateur de la consommation. Ces informations ne peuvent pas être inventées.
+Les pages légales contiennent des champs surlignés en jaune, `[À compléter : …]` : adresse postale et
+téléphone de l'éditeur (obligatoires), hébergeur du serveur de comptes, médiateur de la consommation.
 
 ```bash
 ./a-completer.sh   # liste ce qui reste à remplir
@@ -36,4 +36,5 @@ Ces textes sont des modèles : faites-les relire (juriste, expert-comptable ou C
 | `confidentialite.html` | Politique de confidentialité (RGPD) |
 | `remboursement.html` | Politique de remboursement (14 jours) |
 | `mentions-legales.html` | Mentions légales |
+| `soutenir.html` | Contributions volontaires (Stripe), indépendantes de l'abonnement |
 | `assets/` | Feuille de style, logo, capture d'écran (mode démo) |
