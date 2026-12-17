@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
+Disallow: /maj/
 Sitemap: https://volary.fr/sitemap.xml
