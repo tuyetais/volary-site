@@ -1,0 +1,11 @@
+{
+  "version": "0.1.11",
+  "notes": "Mises à jour : branche maj au lieu des artefacts",
+  "pub_date": "2026-12-17T17:01:33Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZ0oxbkVZRlA5cU45eEZ0M2VIWXAycW9QRXlGU1FrK1ArbDVuYSsvWks5UUN4cm1mRCtwMkkzMCtzZ1dyeXA3V254UFlISStQckxIV0hTYW5TYnhRR2lxbGNXNmZKS1FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTI2ODkzCWZpbGU6VGlrdm9sYXJ5XzAuMS4xMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjExClhLcnMwVmdCQWprS0UreGU0TGd2eE5lMEJMdzc2RmtsRk84cVlidWE5enMyT2VQSTJ4WW9WNFVXcnFRbkJhcGRiWFZNL000NzByNHNIcG43N29MR0NRPT0K",
+      "url": "https://volary.fr/maj/Tikvolary_0.1.11_x64-setup.exe"
+    }
+  }
+}
