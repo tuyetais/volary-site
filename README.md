@@ -1,6 +1,6 @@
 # volary.fr
 
-Site public de TIKVOLARY : présentation, tarifs et pages légales demandées par Paddle.
+Site public de volary.fr : présentation du projet personnel TIKVOLARY (application non distribuée) et page de soutien.
 Pages HTML statiques, sans outil de construction, sans cookie ni ressource tierce.
 Publié par GitHub Pages sur `https://volary.fr`.
 
@@ -14,27 +14,23 @@ Publié par GitHub Pages sur `https://volary.fr`.
    - ajouter un **CNAME** `www` → `tuyetais.github.io`.
 4. Quand GitHub affiche « DNS check successful », cocher **Enforce HTTPS** (le certificat peut prendre jusqu'à 24 h).
 
-Le serveur de comptes utilisera plus tard le sous-domaine `comptes.volary.fr`, indépendant de ce site.
-
-## Avant d'ouvrir les paiements
+## Informations légales à compléter
 
 Les pages légales contiennent des champs surlignés en jaune, `[À compléter : …]` : adresse postale et
-téléphone de l'éditeur (obligatoires), hébergeur du serveur de comptes, médiateur de la consommation.
+téléphone de l'éditeur (obligatoires).
 
 ```bash
 ./a-completer.sh   # liste ce qui reste à remplir
 ```
 
-Ces textes sont des modèles : faites-les relire (juriste, expert-comptable ou CCI) avant la mise en vente.
+Ces textes sont des modèles : faites-les relire (juriste, expert-comptable ou CCI).
 
 ## Fichiers
 
 | Fichier | Contenu |
 |---|---|
-| `index.html` | Présentation, fonctionnalités, tarifs, sécurité, questions, téléchargement |
-| `conditions.html` | Conditions générales d'utilisation et de vente |
+| `index.html` | Présentation, fonctionnalités, vie privée, questions, soutien |
 | `confidentialite.html` | Politique de confidentialité (RGPD) |
-| `remboursement.html` | Politique de remboursement (14 jours) |
 | `mentions-legales.html` | Mentions légales |
-| `soutenir.html` | Contributions volontaires (Stripe), indépendantes de l'abonnement |
+| `soutenir.html` | Contributions volontaires (Stripe) |
 | `assets/` | Feuille de style, logo, capture d'écran (mode démo) |
